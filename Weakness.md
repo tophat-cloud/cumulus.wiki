@@ -1,6 +1,6 @@
 # Support weakness
 
-This document explaining weaknesses definition and supported weakness.
+This document explaining definition of weakness and supported weakness.
 
 ## What's weakness?
 
