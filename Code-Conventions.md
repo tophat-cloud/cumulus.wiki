@@ -1,5 +1,0 @@
-# Javascript
-
-# Python
-
-# ETC
