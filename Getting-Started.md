@@ -1,4 +1,4 @@
-# Getting Started
+# Cumulus SDK
 
 ## Install
 Cumulus captures data by using an SDK within your web application's runtime.
