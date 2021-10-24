@@ -14,3 +14,7 @@
 - [Architecture](https://github.com/tophat-cloud/cumulus/wiki/Architecture)
 - [Convention](https://github.com/tophat-cloud/cumulus/wiki/Convention)
 - [Tech Stack](https://github.com/tophat-cloud/cumulus/wiki/Tech-Stack)
+
+## Beta Testing
+
+- [Nightly](https://github.com/tophat-cloud/cumulus/wiki/Nightly)
